@@ -1,6 +1,6 @@
 # Código Blink
 
-Con la estructura descrita en el archivo [documentacion lopy](https://github.com/FelipeOlivaresM/IOT) de este repositorio procederemos a digitar los siguientes códigos en cada uno de los archivos correspondientes.
+Con la estructura descrita en el archivo [documentacion lopy](https://github.com/FelipeOlivaresM/IOT/tree/master/Documentación) de este repositorio procederemos a digitar los siguientes códigos en cada uno de los archivos correspondientes.
 
 ### Blink.py
 
