@@ -1,1 +1,1 @@
-1
+El código relacionado a este apartado lo puede encontrar en el siguiente [link](https://github.com/FelipeOlivaresM/IOT/wiki/Modelo-de-datos---técnicas-detección) en donde se hace una explicación de su funcionamiento.
