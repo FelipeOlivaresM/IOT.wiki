@@ -29,3 +29,4 @@
 
 **Códigos** 
 * [Client - Subscriber Apache Kafka](https://github.com/FelipeOlivaresM/IOT/wiki/Client---Subscriber-Apache-Kafka)
+* [Modelo de datos - técnicas detección](https://github.com/FelipeOlivaresM/IOT/wiki/Modelo-de-datos---técnicas-detección)
