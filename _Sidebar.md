@@ -25,3 +25,4 @@
 
 **Programas necesarios**
 * [Knime](https://github.com/FelipeOlivaresM/IOT/wiki/Knime)
+* [Jupyter Notebook](https://github.com/FelipeOlivaresM/IOT/wiki/Jupyter-Notebook)
