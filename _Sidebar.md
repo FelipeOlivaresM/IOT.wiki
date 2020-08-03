@@ -22,3 +22,6 @@
 *
 
 # **Modelo de datos**
+
+**Programas necesarios**
+* [Knime](https://github.com/FelipeOlivaresM/IOT/wiki/Knime)
