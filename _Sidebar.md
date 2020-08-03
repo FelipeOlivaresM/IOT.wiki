@@ -1,7 +1,7 @@
-**Inicio**
+# **Inicio**
 
 * [Introducción](https://github.com/FelipeOlivaresM/IOT/wiki)
 
-**Dispositivos**
+# **Dispositivos**
 
 * [Contenido](https://github.com/FelipeOlivaresM/IOT/wiki/Dispositivos)
