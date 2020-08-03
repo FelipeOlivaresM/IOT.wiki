@@ -21,3 +21,4 @@
 * [Lopy to Lopy](https://github.com/FelipeOlivaresM/IOT/wiki/Lopy-to-Lopy)
 *
 
+# **Modelo de datos**
