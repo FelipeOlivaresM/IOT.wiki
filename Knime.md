@@ -3,7 +3,7 @@ Para la instalación de este programa lo primero que se realiza es la descarga d
 ```python
 cd Descargas
 ```
-Luego se descomprime el archivo descargado con la siguiente linea de código: $ 
+Luego se descomprime el archivo descargado con la siguiente linea de código: 
 ```python
 sudo tar -xvzf nombreArchivo.tgz
 ```
