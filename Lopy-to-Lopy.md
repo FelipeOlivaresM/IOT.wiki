@@ -58,7 +58,7 @@ Para la recepción de datos se tiene que mientras *setblocking* es falso se toma
 
 Ahora para el nodo 2 lo único que se va a cambiar será el mensaje que se va a enviar, por lo que ahora se emitirá la palabra *IoT* y cuando lo haga el color del led cambiara a amarillo. El código del nodo 2 es el siguiente:
 
-´´´python
+```python
 
 def node_2 ():
 
