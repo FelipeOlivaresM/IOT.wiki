@@ -2,9 +2,9 @@
 
 Este apartado tiene como función el hacer la explicación del envío de datos usando los dispositivos Lopy y la red de comunicación LoRa. 
 
-Para comenzar se debe garantizar que los dispositivos Lopy que se van a utilizar cuenten con la ultima versión de firmware, con el fin de que al momento de usar LoRa no se vaya a generar ningun error. Por lo que si no se tiene conocimiento si el dispositivo cuenta con la ultima versión, lo invito a dar [click aquí](https://github.com/FelipeOlivaresM/IOT) y abra el archivo *documentación lopy* y haga esta actualización antes de seguir avanzando y de paso verifique si la conexión de la antena se encuentra en la conectada de manera correcta de tal manera que pueda funcionar a 915 MHz.
+Para comenzar se debe garantizar que los dispositivos Lopy que se van a utilizar cuenten con la ultima versión de firmware, con el fin de que al momento de usar LoRa no se vaya a generar ningun error. Por lo que si no se tiene conocimiento si el dispositivo cuenta con la ultima versión, lo invito a dar [click aquí](https://github.com/FelipeOlivaresM/IOT/tree/master/Documentación) y abra el archivo *documentación lopy* y haga esta actualización antes de seguir avanzando y de paso verifique si la conexión de la antena se encuentra en la conectada de manera correcta de tal manera que pueda funcionar a 915 MHz.
 
-Una vez se haya realizado las actualizaciones pertinentes se procede a crear la carpeta en el escritorio, esto con el fin de crear un proyecto nuevo desde cero. Se hará la estructura mencionada en la [documentación](https://github.com/FelipeOlivaresM/IOT) y se crearan los archivos pertinentes. Para este caso el nombre de la carpeta será *communicationLoRa* , el nombre de la librería será *conectionNodes* y el archivo *main*.
+Una vez se haya realizado las actualizaciones pertinentes se procede a crear la carpeta en el escritorio, esto con el fin de crear un proyecto nuevo desde cero. Se hará la estructura mencionada en la [documentación](https://github.com/FelipeOlivaresM/IOT/tree/master/Documentación) y se crearan los archivos pertinentes. Para este caso el nombre de la carpeta será *communicationLoRa* , el nombre de la librería será *conectionNodes* y el archivo *main*.
 
 ### ConectionNodes
 
