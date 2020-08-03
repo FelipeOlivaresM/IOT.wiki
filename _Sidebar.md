@@ -7,8 +7,10 @@
 * [Contenido](https://github.com/FelipeOlivaresM/IOT/wiki/Dispositivos)
 
 **Programas necesarios**
+
 * [Python 3](https://github.com/FelipeOlivaresM/IOT/wiki/Python-3)
 * [Node JS](https://github.com/FelipeOlivaresM/IOT/wiki/NodeJs)
 
 **Adicionales**
+
 *[Puerto Serial](https://github.com/FelipeOlivaresM/IOT/wiki/Puerto-Serial)
